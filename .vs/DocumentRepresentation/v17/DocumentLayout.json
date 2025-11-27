@@ -1,0 +1,385 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\oldfilesconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:oldfilesconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document entities\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document entities\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document entities\\documentmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document entities\\documentmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document entities\\representation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document entities\\representation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document entities\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document entities\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document index\\documentpipelines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document index\\documentpipelines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document index\\documentreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document index\\documentreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document index\\invertedindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document index\\invertedindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\pdfparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\pdfparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\htmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\htmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\docxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\docxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\docparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\docparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\document interface\\idocumentparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:document interface\\idocumentparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\pptparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\pptparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\pptxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\pptxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\txtparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\txtparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\xlsparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\xlsparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\xlsxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\xlsxparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\parsers\\xmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:parsers\\xmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\factoryparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:factoryparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|c:\\users\\adeju\\source\\repos\\documentrepresentation\\documentrepresentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{73AEF6CF-2066-4C13-8186-06EF703BA023}|DocumentRepresentation.csproj|solutionrelative:documentrepresentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DocumentReference.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\DocumentReference.cs",
+              "RelativeDocumentMoniker": "Document Index\\DocumentReference.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\DocumentReference.cs",
+              "RelativeToolTip": "Document Index\\DocumentReference.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T21:48:48.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentPipelines.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\DocumentPipelines.cs",
+              "RelativeDocumentMoniker": "Document Index\\DocumentPipelines.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\DocumentPipelines.cs",
+              "RelativeToolTip": "Document Index\\DocumentPipelines.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswDcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:18:16.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Token.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Token.cs",
+              "RelativeDocumentMoniker": "Document Entities\\Token.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Token.cs",
+              "RelativeToolTip": "Document Entities\\Token.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T21:40:49.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Representation.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Representation.cs",
+              "RelativeDocumentMoniker": "Document Entities\\Representation.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Representation.cs",
+              "RelativeToolTip": "Document Entities\\Representation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T21:42:34.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DocumentMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\DocumentMetadata.cs",
+              "RelativeDocumentMoniker": "Document Entities\\DocumentMetadata.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\DocumentMetadata.cs",
+              "RelativeToolTip": "Document Entities\\DocumentMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T21:39:05.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Document.cs",
+              "RelativeDocumentMoniker": "Document Entities\\Document.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Entities\\Document.cs",
+              "RelativeToolTip": "Document Entities\\Document.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T21:57:04.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OldFilesConverters.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\OldFilesConverters.cs",
+              "RelativeDocumentMoniker": "OldFilesConverters.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\OldFilesConverters.cs",
+              "RelativeToolTip": "OldFilesConverters.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:01:13.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InvertedIndex.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\InvertedIndex.cs",
+              "RelativeDocumentMoniker": "Document Index\\InvertedIndex.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Index\\InvertedIndex.cs",
+              "RelativeToolTip": "Document Index\\InvertedIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:18:38.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PdfParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PdfParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\PdfParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PdfParser.cs",
+              "RelativeToolTip": "Parsers\\PdfParser.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:13:52.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HtmlParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\HtmlParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\HtmlParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\HtmlParser.cs",
+              "RelativeToolTip": "Parsers\\HtmlParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:13:33.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DocxParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\DocxParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\DocxParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\DocxParser.cs",
+              "RelativeToolTip": "Parsers\\DocxParser.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:14:13.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DocParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\DocParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\DocParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\DocParser.cs",
+              "RelativeToolTip": "Parsers\\DocParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:14:38.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDocumentParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Interface\\IDocumentParser.cs",
+              "RelativeDocumentMoniker": "Document Interface\\IDocumentParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Document Interface\\IDocumentParser.cs",
+              "RelativeToolTip": "Document Interface\\IDocumentParser.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T21:54:05.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PptParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PptParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\PptParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PptParser.cs",
+              "RelativeToolTip": "Parsers\\PptParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:15:01.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PptxParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PptxParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\PptxParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\PptxParser.cs",
+              "RelativeToolTip": "Parsers\\PptxParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:15:20.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TxtParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\TxtParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\TxtParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\TxtParser.cs",
+              "RelativeToolTip": "Parsers\\TxtParser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:26:42.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "XlsParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XlsParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\XlsParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XlsParser.cs",
+              "RelativeToolTip": "Parsers\\XlsParser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:15:41.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "XlsxParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XlsxParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\XlsxParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XlsxParser.cs",
+              "RelativeToolTip": "Parsers\\XlsxParser.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:16:00.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "XmlParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XmlParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\XmlParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Parsers\\XmlParser.cs",
+              "RelativeToolTip": "Parsers\\XmlParser.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:13:07.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T21:46:28.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FactoryParser.cs",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\FactoryParser.cs",
+              "RelativeDocumentMoniker": "FactoryParser.cs",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\FactoryParser.cs",
+              "RelativeToolTip": "FactoryParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:23:50.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DocumentRepresentation.csproj",
+              "DocumentMoniker": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\DocumentRepresentation.csproj",
+              "RelativeDocumentMoniker": "DocumentRepresentation.csproj",
+              "ToolTip": "C:\\Users\\adeju\\source\\repos\\DocumentRepresentation\\DocumentRepresentation.csproj",
+              "RelativeToolTip": "DocumentRepresentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T22:11:52.068Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
